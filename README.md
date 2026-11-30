@@ -1,5 +1,5 @@
 # Cyclistic Bike-Share Case Study
-
+![Cyclistic dashboard](dashboard.png)
 Google Data Analytics Professional Certificate capstone: how do annual members and casual riders use bikes differently? Built with BigQuery SQL and Tableau Public.
 
 **Dashboard:** https://public.tableau.com/app/profile/.26238062/viz/CyclisticCaseStudy_17958771904050/CyclisticHowDoAnnualMembersandCasualRidersUseBikesDifferently
